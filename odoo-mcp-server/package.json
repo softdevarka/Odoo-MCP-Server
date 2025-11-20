@@ -1,0 +1,14 @@
+{
+  "name": "odoo-mcp-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Odoo ERP integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "xmlrpc": "^1.3.2"
+  }
+}

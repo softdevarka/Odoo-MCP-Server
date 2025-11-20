@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "odoo": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\ArkaRaha\\Desktop\\erp-mcp-project\\odoo-mcp-server\\index.js"
+      ],
+      "env": {
+        "ODOO_URL": "http://localhost",
+        "ODOO_PORT": "8069",
+        "ODOO_DB": "odoo",
+        "ODOO_USERNAME": "admin@example.com",
+        "ODOO_PASSWORD": "admin123"
+      }
+    }
+  }
+}
